@@ -10,7 +10,7 @@ if (session_status() !== PHP_SESSION_ACTIVE) {
 }
 
 const CMS_ADMIN_FLAG = 'coachdim_admin_authenticated';
-const CMS_DEFAULT_PASSWORD = 'WP28J6KVFQmezYd3';
+const CMS_DEFAULT_PASSWORD = '';  // пароль задаётся через переменную CMS_ADMIN_PASSWORD
 
 function cms_base_path(): string
 {
